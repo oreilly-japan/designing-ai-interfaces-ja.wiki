@@ -8,8 +8,7 @@
 
 |頁               |誤    |正    |
 |:--              |:--   |:--   |
-|6章 P.220 末尾   
-|※第1刷・第2刷において、6章末尾に掲載漏れ（5ページ）がございました。お詫びして訂正いたします。|[ch06-p220-225.pdf](https://www.oreilly.co.jp/pub/9784814401772/designing-ai-interfaces-ebook-p220-225_2nd.pdf) |
+|6章 P.220 末尾   |※第1刷・第2刷において、6章末尾に掲載漏れ（5ページ）がございました。お詫びして訂正いたします。|[ch06-p220-225.pdf](https://www.oreilly.co.jp/pub/9784814401772/designing-ai-interfaces-ebook-p220-225_2nd.pdf) |
 
 ### 第1刷
 
